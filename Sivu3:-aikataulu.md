@@ -1,0 +1,1 @@
+Tarkempaa dokumentaatiota projektin aikataulusta
